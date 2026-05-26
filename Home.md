@@ -26,20 +26,19 @@
 > タスクに記号を入力して登録すると、空文字に置き換えて削除します。（記号入力不可）
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/f07858d4-16e4-4db2-98f7-418c58147c5c" />
 
-<img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/ab258046-4ef0-45a4-ae07-995023c72632" />
 
 ### **_タスク一覧_**
-> タスク新規登録したら、タスク一覧に表示します。
+> 登録しタスクが一覧に表示されます。
 <img width="1189" height="96" alt="image" src="https://github.com/user-attachments/assets/0b7966f1-3cab-4f40-82f4-319c454dc848" />
 
-> 編集ボタンを押下すると、タスク、期限、状態を修正できます。
+> 編集ボタンを押下すると、タスク、期限、状態が編集可能になります。
 <img width="1193" height="93" alt="image" src="https://github.com/user-attachments/assets/815a0e6b-0720-42f4-8d95-2671aed7dd0e" />
 
-> 編集する時、タスク又は期限が未入力になると入力チェック処理が行います。
+> 編集時にタスク名又は期限が未入力の場合、バリデーションチェックを行います。
 
 <img width="1184" height="111" alt="image" src="https://github.com/user-attachments/assets/09e7a352-d6ac-4c70-80d4-14acac1fbd11" />
 
-> 期限が本日以前のタスクは、赤字で表示する。
+> 期限が本日以前のタスクは、赤字で表示されます。
 <img width="1197" height="92" alt="image" src="https://github.com/user-attachments/assets/8bdb5bf3-9bbe-4682-9f51-ae3884c3520b" />
 
 
@@ -48,7 +47,7 @@
 > 削除ボタンを押下すると、一覧から削除されます。
 
 ### **_タスク検索_**
-> タスク名を入力してenterキーを押すと対象タスクのみ一覧に表示されます。
+> タスク名を入力してEnterキーを押すと対象タスクが一覧に表示されます。
 
 <img width="1210" height="296" alt="image" src="https://github.com/user-attachments/assets/4229d41f-ce77-4144-922d-3a4d4efe0498" />
 
