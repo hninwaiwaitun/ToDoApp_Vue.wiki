@@ -1,8 +1,19 @@
-# **システム概要**
-タスク登録システム
+## **概要**
+本システムは、以下の機能を備えたタスク管理システムです。
+* 新規登録
+* タスク、状態の検索
+* 編集
+* 削除
 
-## **タスク新規登録**
-タスクと期限を入力して、登録をする。
+## **技術**
+* Vueバーション：Vue3
+* Node.jsのバーション：24.15.0
+* データベースを使わず、ローカルストレージでブラウザ上にデータを保存します。
+
+## **処理詳細内容**
+### **_タスク新規登録_**
+
+> タスクと期限を入力して、登録をする。
 
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/e8e0ba2a-2973-47c7-8637-7ef862439da8" />
 
@@ -16,6 +27,39 @@
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/f07858d4-16e4-4db2-98f7-418c58147c5c" />
 
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/ab258046-4ef0-45a4-ae07-995023c72632" />
+
+### **_タスク一覧_**
+> タスク新規登録したら、タスク一覧に表示します。
+<img width="1189" height="96" alt="image" src="https://github.com/user-attachments/assets/0b7966f1-3cab-4f40-82f4-319c454dc848" />
+
+> 編集ボタンを押下すると、タスク、期限、状態を修正できます。
+<img width="1193" height="93" alt="image" src="https://github.com/user-attachments/assets/815a0e6b-0720-42f4-8d95-2671aed7dd0e" />
+
+> 編集する時、タスク又は期限が未入力になると入力チェック処理が行います。
+
+<img width="1184" height="111" alt="image" src="https://github.com/user-attachments/assets/09e7a352-d6ac-4c70-80d4-14acac1fbd11" />
+
+> 期限が本日以前のタスクは、赤字で表示する。
+<img width="1197" height="92" alt="image" src="https://github.com/user-attachments/assets/8bdb5bf3-9bbe-4682-9f51-ae3884c3520b" />
+
+
+> 状態を完了に編集すると、タスク一覧から非表示になります。
+
+> 削除ボタンを押下すると、一覧から削除されます。
+
+### **_タスク検索_**
+> タスク名を入力してenterキーを押すと対象タスクのみ一覧に表示されます。
+
+<img width="1210" height="296" alt="image" src="https://github.com/user-attachments/assets/4229d41f-ce77-4144-922d-3a4d4efe0498" />
+
+>チェックボックスは複数選択できます。チェックを入れると、該当するタスクが表示されます。
+
+<img width="1208" height="337" alt="image" src="https://github.com/user-attachments/assets/ef797696-ae8e-4d04-beee-ca298bc27ed4" />
+
+
+
+
+
 
 
 
