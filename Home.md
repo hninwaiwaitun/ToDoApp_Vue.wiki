@@ -10,7 +10,7 @@
 * Node.jsのバーション：24.15.0
 * データベースを使わず、ローカルストレージでブラウザ上にデータを保存します。
 
-## **処理詳細内容**
+## **処理詳細**
 ### **_タスク新規登録_**
 
 > タスクと期限を入力して、登録をする。
@@ -26,9 +26,11 @@
 > タスクに記号を入力して登録すると、空文字に置き換えて削除します。（記号入力不可）
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/f07858d4-16e4-4db2-98f7-418c58147c5c" />
 
+> 期限はカレンダーから日付を選べます。
+<img width="598" height="396" alt="image" src="https://github.com/user-attachments/assets/93a4bb29-bb9e-47d0-8925-e64172b01374" />
 
 ### **_タスク一覧_**
-> 登録しタスクが一覧に表示されます。
+> 登録したタスクが一覧に表示されます。
 <img width="1189" height="96" alt="image" src="https://github.com/user-attachments/assets/0b7966f1-3cab-4f40-82f4-319c454dc848" />
 
 > 編集ボタンを押下すると、タスク、期限、状態が編集可能になります。
@@ -49,11 +51,12 @@
 ### **_タスク検索_**
 > タスク名を入力してEnterキーを押すと対象タスクが一覧に表示されます。
 
-<img width="1210" height="296" alt="image" src="https://github.com/user-attachments/assets/4229d41f-ce77-4144-922d-3a4d4efe0498" />
+<img width="1218" height="361" alt="image" src="https://github.com/user-attachments/assets/daf5202a-b492-4566-8c1d-98546cabe12a" />
 
 >チェックボックスは複数選択できます。チェックを入れると、該当するタスクが表示されます。
 
-<img width="1208" height="337" alt="image" src="https://github.com/user-attachments/assets/ef797696-ae8e-4d04-beee-ca298bc27ed4" />
+<img width="1215" height="404" alt="image" src="https://github.com/user-attachments/assets/79efc0db-5321-496a-b312-d2789da7ef98" />
+
 
 
 
