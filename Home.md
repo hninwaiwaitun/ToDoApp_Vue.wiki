@@ -49,6 +49,26 @@
 > 削除ボタン押下時、削除の確認ダイアログを表示する。「はい」ボタン押下により、該当タスクが一覧から削除される。
 <img width="292" height="105" alt="image" src="https://github.com/user-attachments/assets/eadcb138-341a-47b6-926c-49124f178517" />
 
+
+> ID、タスク、期限の列に昇順、降順を変更でき、対象により一覧が更新されます。
+> > ID_昇順🔼
+<img width="1013" height="160" alt="image" src="https://github.com/user-attachments/assets/431efadf-8b6f-44cd-bf11-e7229f543852" />
+
+> > ID_降順🔽
+<img width="1008" height="158" alt="image" src="https://github.com/user-attachments/assets/0ad639a3-ed78-45f7-a87a-5eeee1039e02" />
+
+> > タスク_昇順🔼
+<img width="1007" height="159" alt="image" src="https://github.com/user-attachments/assets/ade2a476-4864-4eba-a971-aa3c310beae1" />
+
+> > タスク_降順🔽
+<img width="1012" height="155" alt="image" src="https://github.com/user-attachments/assets/e764ce58-4faa-4cf8-9d83-6850f7bcabf3" />
+
+> > 期限_昇順🔼
+<img width="1008" height="155" alt="image" src="https://github.com/user-attachments/assets/eb89ec09-6ce5-493a-bcfb-2cd54d8385a2" />
+
+> > 期限_降順🔽
+<img width="1009" height="161" alt="image" src="https://github.com/user-attachments/assets/bbaed484-9a51-4b11-8083-c3fda5101f4e" />
+
 ### **_タスク検索_**
 > タスク名を入力してEnterキーを押すと対象タスクが一覧に表示されます。
 <img width="1215" height="305" alt="image" src="https://github.com/user-attachments/assets/f0e12334-0fa5-4de6-92d4-b8aa56cc772e" />
@@ -58,13 +78,4 @@
 
 > 完了チェックボックスにチェックすると、状態完了のタスクが表示し、編集ボタンが非活性になります。
 <img width="1216" height="313" alt="image" src="https://github.com/user-attachments/assets/baf6a894-5d8c-4b36-a345-f8adf88c7521" />
-
-
-
-
-
-
-
-
-
-
+***
