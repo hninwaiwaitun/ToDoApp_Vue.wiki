@@ -39,11 +39,10 @@
 <img width="1184" height="111" alt="image" src="https://github.com/user-attachments/assets/09e7a352-d6ac-4c70-80d4-14acac1fbd11" />
 
 > 既に存在しているタスク名を同じ名称を編集した場合、重複チェックを行います。
-
-
+<img width="1033" height="155" alt="image" src="https://github.com/user-attachments/assets/e2f7a600-b72a-4836-8c01-7dc71cfa4fcb" />
 
 > 期限が本日以前のタスクは、赤字で表示されます。
-<img width="1197" height="92" alt="image" src="https://github.com/user-attachments/assets/8bdb5bf3-9bbe-4682-9f51-ae3884c3520b" />
+<img width="3000" height="310" alt="image" src="https://github.com/user-attachments/assets/5c15bfb7-edec-45d9-b7c1-389d48d96123" />
 
 > 状態を完了に編集すると、タスク一覧から非表示になります。
 
