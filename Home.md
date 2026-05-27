@@ -50,7 +50,7 @@
 <img width="292" height="105" alt="image" src="https://github.com/user-attachments/assets/eadcb138-341a-47b6-926c-49124f178517" />
 
 
-> ID、タスク、期限の列に昇順、降順を変更でき、対象により一覧が更新されます。
+> ID、タスク、期限の列をクリックすることで一覧のソート順を変更できます。
 > > ID_昇順🔼
 <img width="1013" height="160" alt="image" src="https://github.com/user-attachments/assets/431efadf-8b6f-44cd-bf11-e7229f543852" />
 
