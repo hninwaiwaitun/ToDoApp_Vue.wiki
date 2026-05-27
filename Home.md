@@ -23,7 +23,10 @@
 <img width="499" height="166" alt="image" src="https://github.com/user-attachments/assets/f07858d4-16e4-4db2-98f7-418c58147c5c" />
 
 > 期限はカレンダーから日付を選べます。
-<img width="598" height="396" alt="image" src="https://github.com/user-attachments/assets/93a4bb29-bb9e-47d0-8925-e64172b01374" />
+<img width="507" height="397" alt="image" src="https://github.com/user-attachments/assets/6273465a-7585-4635-a185-2987c8e60aff" />
+
+> 既に登録済みのタスク名と同じ名称で登録を試みた場合、重複チェック処理を行います。
+<img width="1030" height="296" alt="image" src="https://github.com/user-attachments/assets/9f777b49-321d-4e0c-8fbb-154a18c0fe02" />
 
 ### **_タスク一覧_**
 > 登録したタスクが一覧に表示されます。
@@ -35,12 +38,17 @@
 > 編集時にタスク名又は期限が未入力の場合、バリデーションチェックを行います。
 <img width="1184" height="111" alt="image" src="https://github.com/user-attachments/assets/09e7a352-d6ac-4c70-80d4-14acac1fbd11" />
 
+> 既に存在しているタスク名を同じ名称を編集した場合、重複チェックを行います。
+
+
+
 > 期限が本日以前のタスクは、赤字で表示されます。
 <img width="1197" height="92" alt="image" src="https://github.com/user-attachments/assets/8bdb5bf3-9bbe-4682-9f51-ae3884c3520b" />
 
 > 状態を完了に編集すると、タスク一覧から非表示になります。
 
-> 削除ボタンを押下すると、一覧から削除されます。
+> 削除ボタン押下時、削除の確認ダイアログを表示する。「はい」ボタン押下により、該当タスクが一覧から削除される。
+<img width="292" height="105" alt="image" src="https://github.com/user-attachments/assets/eadcb138-341a-47b6-926c-49124f178517" />
 
 ### **_タスク検索_**
 > タスク名を入力してEnterキーを押すと対象タスクが一覧に表示されます。
