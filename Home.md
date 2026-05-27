@@ -42,7 +42,7 @@
 <img width="1033" height="155" alt="image" src="https://github.com/user-attachments/assets/e2f7a600-b72a-4836-8c01-7dc71cfa4fcb" />
 
 > 期限が本日以前のタスクは、赤字で表示されます。
-<img width="3000" height="310" alt="image" src="https://github.com/user-attachments/assets/5c15bfb7-edec-45d9-b7c1-389d48d96123" />
+<img width="1033" height="100" alt="image" src="https://github.com/user-attachments/assets/5c15bfb7-edec-45d9-b7c1-389d48d96123" />
 
 > 状態を完了に編集すると、タスク一覧から非表示になります。
 
